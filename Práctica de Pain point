@@ -1,0 +1,43 @@
+sistema de gestión de pedidos y stock para emprendimientos textiles, algo que tiene mucha demanda y procesos claros para programar.
+​Aquí tienes una estructura sólida que puedes adaptar:
+​1. Situación Problemática
+​Descripción del problema:
+Muchos pequeños emprendedores textiles en Córdoba gestionan sus ventas, stock de telas y etiquetas de forma manual (cuadernos o chats de WhatsApp). Esto genera pérdida de información, errores en las entregas y falta de control sobre los insumos disponibles. Los afectados son tanto el emprendedor, que pierde tiempo y dinero, como el cliente final, que sufre demoras.
+​Contexto:
+Emprendimientos locales de confección de indumentaria o accesorios que están pasando de una producción artesanal a una escala mayor.
+​Detección de Pain Points:
+Llegamos a este problema tras entrevistar a productores locales, detectando tres "puntos de dolor" críticos:
+​Incertidumbre de Stock: No saber si queda suficiente material para un pedido grande.
+​Caos de Pedidos: Olvidar detalles de personalización (como el tipo de etiqueta o talle).
+​Falta de Trazabilidad: No saber en qué estado de producción está cada prenda.
+​2. Solución Propuesta
+​Descripción de la aplicación (TextilApp):
+Es una plataforma web de gestión integral diseñada específicamente para el sector textil. Permite cargar inventario de insumos, registrar pedidos detallados y seguir el estado de fabricación en tiempo real.
+​Valor aportado: Centraliza la información, reduce el margen de error en la producción y profesionaliza el vínculo con el cliente al tener fechas de entrega precisas.
+​3. Listado de Requerimientos
+​Gestión de Inventario: El sistema debe permitir cargar, editar y eliminar insumos (telas, hilos, etiquetas).
+​Registro de Pedidos: Formulario para ingresar nuevos pedidos con datos del cliente, descripción del producto y fecha de entrega.
+​Panel de Control (Dashboard): Visualización rápida de cuántos pedidos están "Pendientes", "En Proceso" o "Terminados".
+​Gestión de Clientes: Una base de datos simple con historial de compras y contactos.
+​Alertas de Stock: Aviso visual cuando un insumo básico esté por debajo del mínimo necesario.
+​4. Backlog Inicial (Sugerencia para Trello/Jira)
+​To Do (Por hacer):
+​Configuración del entorno de desarrollo (React/Node o el stack elegido).
+​Diseño de la Base de Datos (Tablas de usuarios, productos y pedidos).
+​Maquetado del Login y Registro.
+​In Progress (En proceso):
+​Desarrollo del CRUD de Inventario.
+​Done (Terminado):
+​Documentación de la idea y validación de Pain Points.
+​Nota: Para tu entrega, recuerda crear un tablero en Trello con estas columnas, sacar una captura y pegar el link con acceso público.
+​5. Actas de Reunión (Ejemplo de formato)
+​Reunión Semana 1
+​Fecha: 01/04/2026
+​Participantes: Equipo de Desarrollo.
+​Temas: Lluvia de ideas para el proyecto y elección del sector (Textil).
+​Acuerdos: Realizar entrevistas a 2 emprendedores para detectar necesidades reales.
+​Reunión Semana 2
+​Fecha: 08/04/2026
+​Participantes: Equipo de Desarrollo.
+​Temas: Definición de la solución y listado de funcionalidades (MVP).
+​Acuerdos: Armar el tablero de Trello y comenzar con el diseño de la base de datos.
