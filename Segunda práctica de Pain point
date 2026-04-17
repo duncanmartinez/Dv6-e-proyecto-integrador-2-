@@ -1,0 +1,41 @@
+
+
+Para estructurar este proyecto de desarrollo web de manera profesional y coherente, he diseñado una propuesta basada en una problemática real y relevante. Aquí tienes el desarrollo de los puntos solicitados:
+1. Situación problemática
+Descripción del problema:
+Muchos pequeños emprendedores textiles y artesanos independientes enfrentan una gran dificultad para profesionalizar su marca. El "punto de dolor" (Pain Point) principal es la falta de acceso a insumos de branding personalizados en pequeñas cantidades (como etiquetas de tela o cuero con logo propio). Las grandes industrias exigen mínimos de producción muy altos, dejando al pequeño productor con opciones genéricas que no comunican el valor de su trabajo.
+Afectados: Emprendedores de moda, artesanos y creadores de productos "hechos a mano".
+Contexto: Un mercado creciente de economía circular y productos de autor donde la identidad visual es clave para competir.
+Consecuencias: Pérdida de identidad de marca, imposibilidad de fidelizar clientes y una percepción de menor calidad del producto final.
+Proceso de detección: Se identificó mediante entrevistas a emprendedores locales que manifestaron frustración al no encontrar proveedores que acepten pedidos de baja escala con diseños personalizados.
+2. Solución propuesta: "EtiquetaPro"
+Descripción:
+Una aplicación web que permite a los emprendedores diseñar, previsualizar y encargar etiquetas personalizadas de forma sencilla.
+¿Qué hace?: Ofrece un configurador en línea donde el usuario carga su logo, elige el material (algodón, poliamida, eco-cuero) y las medidas.
+¿Para quién?: Pequeños fabricantes de ropa y accesorios.
+Valor aportado: Elimina la barrera de los "mínimos de compra" elevados y ofrece una herramienta de diseño intuitiva para quienes no son expertos en software gráfico.
+. Listado de requerimientos
+El sistema deberá permitir realizar las siguientes acciones:
+Registro y Perfil: Crear una cuenta para guardar diseños y ver el historial de pedidos.
+Configurador Visual: Cargar imágenes (logos) y añadir texto, seleccionando tipografías y colores.
+Selector de Materiales: Elegir entre distintos tipos de cinta (ej. falla, raso, algodón) y tamaños específicos (ej. 4cm x 1cm).
+Cotizador en Tiempo Real: Mostrar el precio final según la cantidad de unidades seleccionadas.
+Carrito de Compras: Gestionar los productos antes de finalizar la compra.
+Panel de Administración: Para que el equipo pueda ver los pedidos entrantes y los archivos de diseño para imprimir.
+4. Backlog inicial
+Para este proyecto, se ha organizado el trabajo en un tablero ágil con las siguientes columnas: To Do (Pendiente), In Progress (En Proceso) y Done (Terminado).
+Tareas principales en el Backlog:
+Configuración del entorno de desarrollo (React/Node.js).
+Diseño de la base de datos para usuarios y pedidos.
+Desarrollo de la interfaz del "Lienzo de Diseño".
+Integración de pasarela de pagos.
+Pruebas de carga de archivos (formatos PNG/PDF).
+Nota: Debes crear un tablero en Trello o Jira, configurarlo con estas tareas, tomar una captura de pantalla y pegar el enlace de acceso compartido aquí.
+5. Actas de reunión (Resumen Semanal)
+Fecha Participantes Temas Tratados Tareas Acordadas
+Semana 1 Equipo Completo Lluvia de ideas y definición del problema. Investigar proveedores de etiquetas locales.
+Semana 2 Equipo Completo Definición de la solución y alcance del MVP. Redactar el listado de requerimientos.
+Semana 3 Equipo Completo Elección de tecnologías y armado del Backlog. Crear el tablero en Trello y asignar tareas.
+Semana 4 Equipo Completo Diseño de Wireframes y flujo de usuario. Comenzar con el maquetado del Frontend.
+Guía para la entrega: Recuerda completar el punto 4 con tu herramienta de gestión preferida, ya que la captura y el link son requisitos indispensables para validar la actividad ante tus tutores.
+sistema de gestión de pedidos y stock para emprendimientos textiles, algo que tiene mucha demanda y procesos claros para programar.
